@@ -107,3 +107,8 @@ You can use the above paths as input to resolve_folder_differences.py for compar
 ### Wskazówki
 - Im większa głębokość, tym więcej potencjalnych projektów zostanie znalezionych (ale wolniej).
 - Możesz edytować plik .ignore, aby wykluczyć katalogi typu .git, .idea, node_modules itd.
+
+## Documentation and Standards
+
+- [Documentation index](docs/README.md)
+- [Error catalog](errors/README.md)
